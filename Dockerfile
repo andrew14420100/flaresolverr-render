@@ -1,5 +1,8 @@
 FROM ghcr.io/flaresolverr/flaresolverr:latest
+
+# Espone la porta necessaria
 EXPOSE 8191
-# L'immagine ufficiale usa già node, ma dobbiamo assicurarci che il comando sia corretto.
-# Proviamo a usare l'entrypoint originale se possibile, o specificare il percorso completo.
+
+# Specifica esplicitamente il comando di avvio usando node
+# Questo sovrascrive l'entrypoint predefinito dell'immagine
 CMD ["node", "server.js"]
