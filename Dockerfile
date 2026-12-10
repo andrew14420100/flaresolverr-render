@@ -1,8 +1,8 @@
-FROM ghcr.io/flaresolverr/flaresolverr:latest
+FROM flaresolverr/flaresolverr:latest
 
-# Espone la porta necessaria
+# Espone la porta 8191
 EXPOSE 8191
 
-# Specifica esplicitamente il comando di avvio usando node
-# Questo sovrascrive l'entrypoint predefinito dell'immagine
-CMD ["node", "server.js"]
+# Il comando di avvio predefinito dell'immagine è già corretto.
+# Non serve specificare CMD a meno che tu non abbia esigenze specifiche.
+# Lasciamo che l'immagine usi il suo entrypoint default.
